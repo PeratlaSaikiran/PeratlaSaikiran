@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Sai Kiran 👋
 
-<!--
-**PeratlaSaikiran/PeratlaSaikiran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Information Technology graduate (2026) from Hyderabad, India, looking for entry-level roles in **data analytics, Python and software development**.
 
-Here are some ideas to get you started:
+## 🔭 What I'm working on
+- Rebuilding my project portfolio, with one clean, documented project at a time
+- Data analysis with Python (pandas) and SQL
+- Beginner machine learning with Scikit-learn
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Experience
+**Program Intern, HCLTech (TechBee program)**, May 2026 to Nov 2026
+Supported student engagement, interview coordination, record keeping and operations for the program.
+
+## 🛠️ Skills
+| Area | Tools |
+|---|---|
+| Languages | Python, JavaScript, SQL (learning) |
+| Data | pandas, Excel, Scikit-learn (learning) |
+| Web | MERN stack, Django, Flask |
+| Tools | Git, GitHub, VS Code |
+
+## 🎓 Certifications
+- Microsoft Azure AI Engineer Associate
+- Salesforce Developer
+- NPTEL: Ethical Hacking
+- Tutedude: Python and Data Science
+
+## 📌 Projects
+Coming soon. First project: data analysis with Python and SQL.
+
+## 📫 Connect with me
+- LinkedIn: [peratla-sai-kiran](https://www.linkedin.com/in/peratla-sai-kiran)
+- Email: peratlasai06@gmail.com
