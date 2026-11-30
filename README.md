@@ -9,6 +9,7 @@ B.Tech Information Technology graduate (2026) from Hyderabad, India, looking for
 
 ## 💼 Experience
 **Program Intern, HCLTech (TechBee program)**, May 2026 to Nov 2026
+
 Supported student engagement, interview coordination, record keeping and operations for the program.
 
 ## 🛠️ Skills
